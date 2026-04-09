@@ -1,0 +1,65 @@
+/*Mobile (480px) */
+@media (max-width: 480px) {
+
+  .title {
+    font-size: 24px;
+  }
+
+  .subtitle {
+    font-size: 14px;
+    padding: 0 10px;
+  }
+
+  .searchbar-div {
+    height: 15vh;
+  }
+
+  .search-bar {
+    max-width: 90%;
+    height: 38px;
+    font-size: 14px;
+  }
+
+  .user-card {
+    width: 90%;
+    padding: 8px 10px;
+  }
+
+  .repo-data {
+    padding: 12px;
+  }
+
+  .pagi-btn {
+    width: 70px;
+    font-size: 13px;
+  }
+}
+
+/*Tablet (481px–768px) */
+@media (max-width: 768px) {
+
+  .search-bar {
+    max-width: 80%;
+  }
+
+  .user-card {
+    width: 85%;
+  }
+
+  .repo-data {
+    width: 90%;
+    margin: 10px auto;
+  }
+}
+
+/*Small Laptop (769px–1024px) */
+@media (max-width: 1024px) {
+
+  .search-bar {
+    max-width: 400px;
+  }
+
+  .user-card {
+    width: 350px;
+  }
+}
